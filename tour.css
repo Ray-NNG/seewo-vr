@@ -51,7 +51,7 @@ footer{position:absolute;bottom:var(--bottom);left:var(--pad);right:var(--pad);p
 .counter{gap:12px;font:500 .88rem Arial,sans-serif;color:#e5ebf4;letter-spacing:.08em;font-variant-numeric:tabular-nums}
 .counter b{color:white;font-size:1.06rem}
 .counter div{background:#ffffff5e;height:3px;width:99px;border-radius:2px;overflow:hidden}
-.counter em{display:block;background:#46bcff;height:100%;width:11.111%;transition:width .45s}
+.counter em{display:block;background:#46bcff;height:100%;width:12.5%;transition:width .45s}
 h1{font-size:clamp(36px,3.5vw,66px);line-height:1.2;margin:10px 0;letter-spacing:.055em;font-weight:600}
 p{margin:0;line-height:1.65}
 #intro p{font-size:1.05rem;letter-spacing:.04em;color:#fafcff;max-width:78%}
@@ -116,3 +116,16 @@ h1{font-size:1.7rem;margin:0}#intro{padding-bottom:12px;display:flex;gap:14px;al
 @media(min-width:520px) and (max-width:720px){.actions span{display:block}.actions button:not(#full){width:auto;padding:0 13px}.brand i,.brand span:last-child{display:block}.brand span:last-child{font-size:.9rem}}
 @media(max-width:350px){h1{font-size:1.6rem}#catalog{top:21px}}
 @media(max-height:590px) and (max-width:550px){.counter{display:none}}
+
+.slide,.frame{position:absolute;inset:0;overflow:hidden}
+.slide{background:#102138}
+.slide:before{content:"";position:absolute;inset:-40px;background:var(--back,none) center/cover;filter:blur(22px) brightness(.72)}
+.slide+.slide{box-shadow:6px 0 36px #04142740}
+.thumb:nth-child(2) img{object-position:66% center}
+.thumb:nth-child(3) img{object-position:64% center}
+#intro h1.long{font-size:clamp(28px,3.2vw,58px)}
+#advance span{white-space:nowrap}
+@media(max-width:720px){#intro h1.long{font-size:clamp(18px,5.8vw,29px)}#catalog{top:0;font-size:.8rem;height:29px}#caption{min-height:48px}.counter{height:26px}}
+@media(max-width:385px){#catalog{font-size:0}}
+@media(max-height:590px){#intro h1.long{font-size:clamp(17px,3.5vw,26px)}#caption{min-height:36px}#catalog{top:0}}
+@media(max-width:420px) and (max-height:590px){#catalog{font-size:0;gap:0}#catalog i:last-child{display:none}}
